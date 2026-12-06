@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-
 :root {
   --navy: #07111f;
   --panel: #101d2d;
@@ -15,7 +13,82 @@
 .stApp {
   background: radial-gradient(circle at 85% 0%, #102a46 0%, var(--navy) 42%);
   color: var(--text);
-  font-family: 'Inter', sans-serif;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+html, body, [class*="css"] {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif !important;
+  color: var(--text);
+}
+
+.stApp h1,
+.stApp h2,
+.stApp h3,
+.stApp h4,
+.stApp h5,
+.stApp h6,
+.stApp p,
+.stApp label,
+.stApp caption,
+.stApp small,
+.stApp span {
+  color: var(--text) !important;
+}
+
+.stApp [data-testid="stCaptionContainer"] p,
+.stApp [data-testid="stCaptionContainer"],
+.stApp small,
+.stApp .caption {
+  color: #b1c1d4 !important;
+}
+
+.stApp [data-testid="stHeader"] {
+  background: transparent;
+}
+
+.stApp [data-testid="stMarkdownContainer"] {
+  color: var(--text);
+}
+
+.stApp [data-testid="stWidgetLabel"],
+.stApp [data-testid="stWidgetLabel"] p {
+  color: #f2f7ff !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+
+.stApp input,
+.stApp textarea {
+  color: #f7fbff !important;
+  background-color: #16263a !important;
+  -webkit-text-fill-color: #f7fbff !important;
+  font-size: 16px !important;
+}
+
+.stApp input::placeholder,
+.stApp textarea::placeholder {
+  color: #99aac0 !important;
+  -webkit-text-fill-color: #99aac0 !important;
+  opacity: 1;
+}
+
+.stApp [data-testid="stTextInput"] > div,
+.stApp [data-testid="stTextArea"] > div {
+  background: #16263a;
+  border: 1px solid #3a5875;
+  border-radius: 8px;
+}
+
+.stApp [data-testid="stDataFrame"] {
+  color: #edf5ff;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label,
+[data-testid="stSidebar"] [role="radiogroup"] label p,
+[data-testid="stSidebar"] [role="radiogroup"] label span {
+  color: #edf5ff !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
 }
 
 [data-testid="stSidebar"] {
@@ -81,6 +154,39 @@ div[data-testid="stMetric"] {
   border: 1px solid rgba(112,179,229,.12);
   border-radius: 14px;
   padding: 14px;
+}
+
+.stApp [data-testid="stMetricLabel"] p,
+.stApp [data-testid="stMetricLabel"] {
+  color: #b1c1d4 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+}
+
+.stApp [data-testid="stMetricValue"] {
+  color: #ffffff !important;
+  font-size: 30px !important;
+  font-weight: 700 !important;
+}
+
+.stApp [data-testid="stMetricDelta"] {
+  color: #67dfb9 !important;
+}
+
+.stApp .stButton button,
+.stApp .stDownloadButton button {
+  color: #ffffff !important;
+  background: #1d64c8 !important;
+  border: 1px solid #3b82f6 !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+}
+
+.stApp .stButton button:hover,
+.stApp .stDownloadButton button:hover {
+  color: #ffffff !important;
+  background: #2878e5 !important;
+  border-color: #63b3ff !important;
 }
 
 @media (max-width: 900px) {
