@@ -149,7 +149,4 @@ Use a Celery/RQ worker or dedicated inference service for long videos instead of
 expensive processing in a web request.
 
 ## Project Report and Presentation
-
-- [Internship report](/docs/internship_report.md)
-- [Presentation outline](/docs/presentation.md)
 - [Architecture diagram](/docs/architecture.md)
