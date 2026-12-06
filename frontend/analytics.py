@@ -29,12 +29,12 @@ def render_analytics(title: str):
     c1, c2 = st.columns(2)
     with c1:
         fig = px.histogram(filtered, x="Density", color="Density")
-        fig.update_layout(template="plotly_dark", paper_bgcolor="#111111", plot_bgcolor="#111111",
-                          font={"color": "#ffffff"}, colorway=["#ffffff", "#bdbdbd", "#888888", "#555555"])
+        fig.update_layout(template="plotly_white", paper_bgcolor="#ffffff", plot_bgcolor="#ffffff",
+                          font={"color": "#111111"}, colorway=["#111111", "#555555", "#777777", "#999999"])
         st.plotly_chart(fig, use_container_width=True)
     with c2:
         fig = px.pie(filtered, names="Density", title="Traffic density distribution")
-        fig.update_layout(template="plotly_dark", paper_bgcolor="#111111",
-                          font={"color": "#ffffff"}, colorway=["#ffffff", "#bdbdbd", "#888888", "#555555"])
+        fig.update_layout(template="plotly_white", paper_bgcolor="#ffffff",
+                          font={"color": "#111111"}, colorway=["#111111", "#555555", "#777777", "#999999"])
         st.plotly_chart(fig, use_container_width=True)
     st.dataframe(filtered, use_container_width=True)

@@ -193,8 +193,8 @@ elif page == "Congestion Prediction":
         fig.add_trace(go.Scatter(y=result.actual, name="Actual"))
         fig.add_trace(go.Scatter(y=result.predicted, name="Predicted"))
         fig.add_trace(go.Scatter(y=result.future, name="Future forecast"))
-        fig.update_layout(template="plotly_dark", paper_bgcolor="#111111", plot_bgcolor="#111111",
-                          font={"color": "#ffffff"}, colorway=["#ffffff", "#bdbdbd", "#888888"])
+        fig.update_layout(template="plotly_white", paper_bgcolor="#ffffff", plot_bgcolor="#ffffff",
+                          font={"color": "#111111"}, colorway=["#111111", "#555555", "#777777"])
         st.plotly_chart(fig, use_container_width=True)
         st.caption("Evaluation uses held-out historical records. A Ridge lag model is fitted to this deployment's database.")
 
