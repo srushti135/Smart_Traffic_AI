@@ -60,9 +60,11 @@ def render_overview():
     left, right = st.columns(2)
     with left:
         fig = px.bar(df, x="filename", y=["Cars", "Buses", "Trucks", "Motorcycles"], barmode="group")
-        fig.update_layout(template="plotly_dark", paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
+        fig.update_layout(template="plotly_dark", paper_bgcolor="#111111", plot_bgcolor="#111111",
+                          font={"color": "#ffffff"}, colorway=["#ffffff", "#bdbdbd", "#888888", "#555555"])
         st.plotly_chart(fig, use_container_width=True)
     with right:
         fig = px.line(df.sort_values("created_at"), x="created_at", y="Vehicles", markers=True)
-        fig.update_layout(template="plotly_dark", paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)")
+        fig.update_layout(template="plotly_dark", paper_bgcolor="#111111", plot_bgcolor="#111111",
+                          font={"color": "#ffffff"}, colorway=["#ffffff", "#bdbdbd", "#888888", "#555555"])
         st.plotly_chart(fig, use_container_width=True)

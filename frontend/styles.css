@@ -1,17 +1,17 @@
 :root {
-  --navy: #07111f;
-  --panel: #101d2d;
-  --panel-2: #15263a;
-  --cyan: #35c3f3;
-  --blue: #3b82f6;
-  --text: #edf5ff;
-  --muted: #93a7bd;
-  --success: #20c997;
-  --warning: #f9b44d;
+  --navy: #000000;
+  --panel: #111111;
+  --panel-2: #1a1a1a;
+  --cyan: #ffffff;
+  --blue: #ffffff;
+  --text: #ffffff;
+  --muted: #cccccc;
+  --success: #ffffff;
+  --warning: #ffffff;
 }
 
 .stApp {
-  background: radial-gradient(circle at 85% 0%, #102a46 0%, var(--navy) 42%);
+  background: #000000;
   color: var(--text);
   font-family: "Segoe UI", Arial, Helvetica, sans-serif;
 }
@@ -92,8 +92,8 @@ html, body, [class*="css"] {
 }
 
 [data-testid="stSidebar"] {
-  background: linear-gradient(180deg, #0b1727 0%, #09121e 100%);
-  border-right: 1px solid rgba(125, 180, 230, .12);
+  background: #080808;
+  border-right: 1px solid #333333;
 }
 
 .brand {
@@ -191,4 +191,80 @@ div[data-testid="stMetric"] {
 
 @media (max-width: 900px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Monochrome theme overrides */
+.stApp,
+.stApp [data-testid="stAppViewContainer"] {
+  background: #000000 !important;
+  color: #ffffff !important;
+}
+
+[data-testid="stSidebar"] {
+  background: #080808 !important;
+  border-right: 1px solid #333333 !important;
+}
+
+.kpi-card,
+.panel,
+div[data-testid="stMetric"] {
+  background: #111111 !important;
+  border: 1px solid #444444 !important;
+  box-shadow: none !important;
+}
+
+.kpi-label,
+.stApp [data-testid="stMetricLabel"] p,
+.stApp [data-testid="stMetricLabel"] {
+  color: #cccccc !important;
+}
+
+.kpi-value,
+.kpi-accent,
+.stApp [data-testid="stMetricValue"] {
+  color: #ffffff !important;
+}
+
+.brand-mark {
+  background: #ffffff !important;
+  color: #000000 !important;
+  box-shadow: none !important;
+}
+
+.status-live {
+  color: #ffffff !important;
+}
+
+.status-live::before {
+  background: #ffffff !important;
+  box-shadow: none !important;
+}
+
+.stApp input,
+.stApp textarea,
+.stApp [data-testid="stTextInput"] > div,
+.stApp [data-testid="stTextArea"] > div {
+  background: #111111 !important;
+  border: 1px solid #555555 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.stApp .stButton button,
+.stApp .stDownloadButton button {
+  background: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #ffffff !important;
+}
+
+.stApp .stButton button:hover,
+.stApp .stDownloadButton button:hover {
+  background: #dddddd !important;
+  color: #000000 !important;
+  border: 1px solid #ffffff !important;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label[data-selected="true"] {
+  background: #222222 !important;
+  border-radius: 8px;
 }
